@@ -1,0 +1,20 @@
+{
+  "data": {
+    "type": "appStoreVersionAppVersionStateUpdated",
+    "id": "7c81a5d4-2f3e-4b6a-9c1d-0e8f7a6b5c4d",
+    "version": 1,
+    "attributes": {
+      "newValue": "READY_FOR_REVIEW",
+      "oldValue": "PREPARE_FOR_SUBMISSION",
+      "timestamp": "2025-04-16T05:00:52.745Z"
+    },
+    "relationships": {
+      "instance": {
+        "data": {
+          "type": "appStoreVersions",
+          "id": "ad7e3c1b-9f2a-4d8e-b6c5-1a2b3c4d5e6f"
+        }
+      }
+    }
+  }
+}

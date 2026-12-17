@@ -1,0 +1,9 @@
+{
+  "data" : {
+    "type" : "webhookPingCreated",
+    "version" : 1,
+    "attributes" : {
+      "timestamp" : "2026-12-15T04:56:31.34110595Z"
+    }
+  }
+}

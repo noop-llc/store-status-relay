@@ -1,0 +1,12 @@
+{
+  "type": "event",
+  "seq": 13,
+  "store": "appStore",
+  "eventID": "7c81a5d4-2f3e-4b6a-9c1d-0e8f7a6b5c4d",
+  "appID": "1234567890",
+  "eventType": "appStoreVersionAppVersionStateUpdated",
+  "newValue": "READY_FOR_REVIEW",
+  "oldValue": "PREPARE_FOR_SUBMISSION",
+  "occurredAt": "2025-04-16T05:00:52.745Z",
+  "isPing": false
+}

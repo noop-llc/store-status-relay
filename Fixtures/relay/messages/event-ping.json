@@ -1,0 +1,12 @@
+{
+  "type": "event",
+  "seq": 14,
+  "store": "appStore",
+  "eventID": "sha256:4f1c2b7d90ae3365c8f2d41e7ab05c9961fd3e2a8b74c01d5e6f9a3b2c1d0e4f",
+  "appID": "1234567890",
+  "eventType": "webhookPingCreated",
+  "newValue": null,
+  "oldValue": null,
+  "occurredAt": "2026-12-15T04:56:31.34110595Z",
+  "isPing": true
+}

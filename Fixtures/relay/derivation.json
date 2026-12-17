@@ -1,0 +1,6 @@
+{
+  "_comment": "Values derived from the relay secret. Tests check that both the Worker and the Mac app produce them. Computed independently with Python's hmac",
+  "relaySecret": "pilotlight-test-relay-secret-0123456789abcdef",
+  "webhookSecret": "77c54507425cd55331396ffbaf7ae141890acf0f0d3d915f6dbe887670431c3f",
+  "clientToken": "3e86da86d8353beb87caa4a0b6452c59467e9f8172a5f3f3ad98e805c4271070"
+}
